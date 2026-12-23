@@ -35,3 +35,13 @@ header{background:#13171a;border-color:#293330}
 .side-panel h3{color:#a8b5ad;letter-spacing:.7px}
 footer{border-color:#293330}
 @media(max-width:850px){.game-layout{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Original hand-drawn SVG chessmen */
+.custom-piece{display:block;width:82%;height:88%;overflow:visible;filter:drop-shadow(0 2px 1px rgba(0,0,0,.22))}
+.custom-piece g{stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.piece-ivory g{fill:#F1F2E9;stroke:#87928A}
+.piece-graphite g{fill:#202925;stroke:#AAB6A8}
+.custom-piece .piece-detail{fill:none;stroke:#A7B0A6;stroke-width:2.4}
+.custom-piece .piece-eye{fill:#718074;stroke:none}
+.piece{display:flex;align-items:center;justify-content:center;width:100%;height:100%;position:relative;z-index:1}
